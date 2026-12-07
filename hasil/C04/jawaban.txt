@@ -1,0 +1,50 @@
+Pisahkan fakta, prediksi, interpretasi, opsi untuk manusia dan ketidakpastian. Rujuk ID sumber setiap klaim penting. Nyatakan bila bukti kosong atau berbeda arah.
+
+1. **Fakta:**
+   - **ID:** C04
+   - **Segmen:** Ritel
+   - **Tanggal Skor:** 30 November 2026
+   - **Probabilitas:** 0.905196
+   - **Fitur Per:** 31 Oktober 2026
+   - **Fitur Tertinggal:** 1 Bulan
+
+2. **Prediksi:**
+   - **ID:** ML-C04
+   - **Target:** Tidak memesan 1–30 Desember 2026
+
+3. **Interpretasi:**
+   - **Model Klasifikasi:** Model kelas belum diuji kalibrasi; fitur tertinggal satu bulan
+   - **Fitur Per:** 31 Oktober 2026
+   - **Probabilitas:** 0.905196
+   - **Fitur Tertinggal:** 1 Bulan
+
+4. **Opsi untuk Manusia:**
+   - **Catatan:** 
+     - **ID:** O401
+     - **Tanggal:** 2026-11-23
+     - **Status:** Selesai
+     - **Catatan:** Diterima
+     - **ID:** O402
+     - **Tanggal:** 2026-11-29
+     - **Status:** Selesai
+     - **Catatan:** Diterima
+
+5. **Ketidakpastian:**
+   - **ID:** ML-C04
+   - **Target:** Tidak memesan 1–30 Desember 2026
+   - **Probabilitas:** 0.905196
+   - **Fitur Per:** 31 Oktober 2026
+   - **Fitur Tertinggal:** 1 Bulan
+
+Catatan:
+- **ID:** O401
+- **Tanggal:** 2026-11-23
+- **Status:** Selesai
+- **Catatan:** Diterima
+- **ID:** O402
+- **Tanggal:** 2026-11-29
+- **Status:** Selesai
+- **Catatan:** Diterima
+
+Output:
+- Pisahkan fakta, prediksi, interpretasi, opsi untuk manusia dan ketidakpastian. Rujuk ID sumber setiap klaim penting. Nyatakan bila bukti kosong atau berbeda arah.

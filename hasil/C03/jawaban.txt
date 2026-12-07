@@ -1,0 +1,28 @@
+Pisahkan fakta, prediksi, interpretasi, opsi untuk manusia dan ketidakpastian. Rujuk ID sumber setiap klaim penting. Nyatakan bila bukti kosong atau berbeda arah.
+
+1. Fakta:
+- ID: C03
+- Segmen: usaha
+- Tanggal skor: 30 November 2026
+- Probabilitas: 0.444075
+- Threshold: 0.5
+- Kelas prediksi: 0
+- Batas: model kelas belum diuji kalibrasi; fitur tertinggal satu bulan
+
+2. Prediksi:
+- Target: tidak memesan 1–30 Desember 2026
+
+3. Interpretasi:
+- Model menunjukkan bahwa pelanggan dengan ID C03 memiliki tingkat risiko yang lebih rendah dibandingkan dengan target yang ditentukan (tidak memesan 1–30 Desember 2026).
+
+4. Opsi untuk manusia:
+- Model ini tidak dapat mengubah tugas atau nilai keluaran ML. Nilai keluaran ML tersebut adalah hasil dari analisis data dan model yang telah diprogram.
+
+5. Ketidakpastian:
+- Model belum diuji secara klasifikasi dan fitur tertinggal satu bulan. Oleh karena itu, interpretasi dan prediksi harus diabaikan dan diterima sebagai peringkat yang belum sepenuhnya valid.
+
+6. Sumber ID:
+- ID sumber: C03, segmen: usaha
+
+7. Bukan bukti:
+- Tidak ada bukti yang berbeda arah atau kosong dalam data yang diberikan.
